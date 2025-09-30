@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="static/contact.css">
+</head>
+
+<body>
+    <header>
+        <h1>Resturant EK</h1>
+    </header>
+    <nav class="menu full-bleed">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a class="aktiv" href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <div>
+            <section>
+                <article>
+                    <ul>
+                        <li>Guldbertsgade 29N <br> 2200 Copenhagen</li>
+                        <li>Phone no.: <span class="highlighted">20 82 53 20</span></li>
+                        <li>E-mail: <span class="highlighted">info@resturantek.dk</span></li>
+                    </ul>
+                </article>
+                <form action="">
+                    <fieldset>
+                        <legend>Contact form</legend>
+                        <p>
+                            <label for="full_name">Full name</label>
+                            <input type="text" name="full_name" id="full_name" required>
+                        </p>
+                        <p>
+                            <label for="phone_number">Phone no.</label>
+                            <input type="number" name="phone_number" id="phone_number" max="12" required>
+                        </p>
+                        <p>
+                            <label for="email">Phone no.</label>
+                            <input type="text" name="email" id="email" required>
+                        </p>
+                        <p>
+                            <label for="persons">Persons</label>
+                            <input class="persons" type="text" id="persons" name="persons" required>
+                        </p>
+
+                        <p>
+                            <label for="date">Date and time</label>
+                            <input class="date" type="date" id="date" name="reservation_date" min="2025-01-01"
+                                max="2025-12-31" required>
+                        </p>
+                        <p>
+                            <label for="further_info">Further information</label>
+                            <textarea name="further_info" id="further_info" rows="5"></textarea>
+
+                        </p>
+                        <button id="reservation_BTN" type="submit">Send</button>
+                    </fieldset>
+
+
+
+                </form>
+            </section>
+            <section>
+                <img src="img/map.jpg" alt="picture of Resturant location">
+            </section>
+
+        </div>
+    </main>
+    <footer>
+        <p>&copy;2021-2025 EK Development</p>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,71 @@
+@import url(style.css);
+
+main div{
+    display: flex;
+    flex-flow: column-reverse;
+    gap: 1rem;
+    
+}
+
+section img{
+    outline: 1px auto var(--black);
+    padding: 0.5rem;
+    border-radius: var(--smallBorderRadis);
+}
+
+section ul li{
+    padding: 0.5rem 0;
+    list-style-type: none;
+}
+
+
+section ul span{
+
+color:var(--red);
+font-weight: bold;
+
+}
+
+form p{
+    display: flex;
+    flex-flow: column;
+    margin: 0.5rem;
+     
+}
+
+input{
+    padding:  0.2rem;
+}
+
+fieldset{
+    border-radius: var(--smallBorderRadis);
+    border: 2px solid var(--black);
+    & legend{
+        margin: 0.5rem;
+    }
+}
+
+.persons{
+    max-width: 20%;
+}
+
+.date{
+    
+    max-width: 70%;
+}
+
+#reservation_BTN{
+    background-color: var(--blue);
+    color: var(--white);
+    border: none;
+    border-radius: var(--smallBorderRadis);
+    padding: 0.2rem 1rem;
+    margin: 0 1.5rem 0.5rem;
+}
+
+@media (min-width: 1024px) {
+    main div {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+}

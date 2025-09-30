@@ -1,0 +1,79 @@
+@import url(style.css);
+
+li:has(.food-item){
+    list-style: none;
+    background: var(--beigh);
+    padding: 1rem;
+    border-radius: var(--smallBorderRadis);
+    
+    &:not(:first-of-type){
+        margin: 1rem 0;
+    }
+    
+    & article{
+        
+        display: flex;
+        flex-flow: column;
+        justify-content: space-between;
+        gap: 0.7rem;
+
+    }
+    
+    & img{
+        border-radius: var(--smallBorderRadis);
+    }
+
+    & h3{
+        color: var(--blue);
+        text-align: center;
+    }
+
+    & .price-tag{
+        background-color: var(--red);
+        border: 5px solid var(--yellow);
+        border-radius: var(--smallBorderRadis);
+        padding:0.2rem 0.5rem;
+        color: var(--white);
+        width: fit-content;
+        
+    }
+
+}
+
+
+@media (min-width: 760px) {
+    
+    .food-item{
+        display: flex;
+        flex-flow: row-reverse;
+        
+        & img{
+          flex: 1 0 50%;  
+        }
+
+        & h3{
+            text-align: left !important;
+        }
+    
+    }
+}
+
+@media (min-width: 1024px) {
+     ul:has(.food-item){
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        align-items: center;
+        gap: 1rem;
+
+        & img{
+            aspect-ratio: 1;
+           background-size: contain;
+        background-repeat: no-repeat;
+        }
+    }
+
+   
+
+    
+}
