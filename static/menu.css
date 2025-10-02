@@ -1,6 +1,6 @@
 @import url(style.css);
 
-li:has(.food-item){
+.food-item{
     list-style: none;
     background: var(--beigh);
     padding: 1rem;
@@ -59,7 +59,7 @@ li:has(.food-item){
 }
 
 @media (min-width: 1024px) {
-     ul:has(.food-item){
+     #food_menu{
         display: grid;
         grid-template-columns: 1fr 1fr;
         grid-template-rows: 1fr 1fr;
@@ -71,9 +71,7 @@ li:has(.food-item){
            background-size: contain;
         background-repeat: no-repeat;
         }
-    }
-
-   
+    }   
 
     
 }
